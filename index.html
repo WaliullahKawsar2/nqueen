@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>N-Queens Visualizer</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>♛ N-Queens Visualizer ♛</h1>
+  <p>Enter N to see queens placed safely:</p>
+  <input type="number" id="nValue" value="8" min="4" max="15" />
+  <input
+    type="text"
+    id="queenImageUrl" class="hidden"
+    placeholder="Enter queen image URL or leave blank for default"
+  />
+  <button onclick="solveNQueens()">Solve</button>
+
+  <div class="board" id="chessboard"></div>
+  <script src="script.js"></script>
+</body>
+</html>
